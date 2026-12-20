@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Sensor Lab</string>
+    <string name="tab_sensors">Sensors</string>
+    <string name="tab_temperature">Temperature</string>
+    <string name="tab_tools">Compass &amp; Level</string>
+    <string name="tab_shake">Shake</string>
+
+    <string name="search_sensors_hint">Search sensors by name or vendor...</string>
+    <string name="summary_total_sensors">Total Sensors: %1$d</string>
+    <string name="summary_active_sensors">Active: %1$d</string>
+    <string name="vendor_prefix">Vendor: %1$s</string>
+    <string name="power_format">Power: %1$.3f mA</string>
+    <string name="max_range_format">Max Range: %1$.2f</string>
+    <string name="resolution_format">Resolution: %1$.5f</string>
+    <string name="delay_format">Min Delay: %1$d µs</string>
+    <string name="type_format">Type ID: %1$d (%2$s)</string>
+    <string name="status_available">Available</string>
+    <string name="status_unavailable">Unavailable</string>
+    <string name="status_active">Active</string>
+    <string name="status_idle">Idle</string>
+
+    <string name="temp_title">Ambient Temperature</string>
+    <string name="temp_celsius_format">%1$.1f °C</string>
+    <string name="temp_fahrenheit_format">%1$.1f °F</string>
+    <string name="temp_sensor_name">Hardware Sensor: %1$s</string>
+    <string name="temp_not_available_title">Ambient Temperature Sensor Not Found</string>
+    <string name="temp_not_available_desc">This device does not have an ambient temperature hardware sensor built-in.\n\nTo test ambient temperature live readings, open the Android Emulator, click Extended Controls (\u2026) \u2192 Virtual sensors \u2192 Environment tab, and enable Ambient Temperature simulation.</string>
+
+    <string name="compass_title">Digital Compass</string>
+    <string name="spirit_level_title">Spirit Level</string>
+    <string name="azimuth_format">Bearing: %1$d° %2$s</string>
+    <string name="pitch_format">Pitch: %1$.1f°</string>
+    <string name="roll_format">Roll: %1$.1f°</string>
+    <string name="level_status_centered">Level Centered</string>
+    <string name="level_status_tilted">Surface Tilted</string>
+
+    <string name="shake_title">Shake Gesture Detector</string>
+    <string name="shake_instruction">Shake your device to detect gesture!</string>
+    <string name="shake_count_format">Shakes Count: %1$d</string>
+    <string name="shake_force_format">Current Force: %1$.2f g</string>
+    <string name="shake_sensitivity">Sensitivity: %1$.1f g</string>
+    <string name="reset_counter">Reset Counter</string>
+    <string name="shake_detected_toast">Shake gesture detected!</string>
+
+    <string name="sensor_detail_title">Sensor Details &amp; Live Data</string>
+    <string name="live_values_title">Real-Time Sensor Values</string>
+    <string name="hardware_specs_title">Hardware Specifications</string>
+    <string name="accuracy_title">Accuracy: %1$s</string>
+    <string name="accuracy_high">High</string>
+    <string name="accuracy_medium">Medium</string>
+    <string name="accuracy_low">Low</string>
+    <string name="accuracy_unreliable">Unreliable</string>
+    <string name="close">Close</string>
+</resources>

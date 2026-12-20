@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_sensors"
+        android:icon="@drawable/ic_sensors"
+        android:title="@string/tab_sensors" />
+    <item
+        android:id="@+id/nav_temperature"
+        android:icon="@drawable/ic_thermostat"
+        android:title="@string/tab_temperature" />
+    <item
+        android:id="@+id/nav_tools"
+        android:icon="@drawable/ic_compass"
+        android:title="@string/tab_tools" />
+    <item
+        android:id="@+id/nav_shake"
+        android:icon="@drawable/ic_vibration"
+        android:title="@string/tab_shake" />
+</menu>
